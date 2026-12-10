@@ -95,7 +95,7 @@ python -m firescout --serial /dev/serial0
 Open **http://localhost:8080** on the same computer, or replace `localhost` with the Raspberry Pi's network address to view the dashboard from another device.
 
 Configuration lives in [firescout/config.yaml](firescout/config.yaml). Mission logs and snapshots are written to the configured mission data directory.
- [![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/idhant-mehta/project-r.e.s.c.u.e.?utm_source=readme&utm_medium=badge)
+ [![Architecture diagram of idhant-mehta/project-r.e.s.c.u.e.](https://gitdiagram.com/idhant-mehta/project-r.e.s.c.u.e./diagram.png)](https://gitdiagram.com/idhant-mehta/project-r.e.s.c.u.e.?utm_source=readme&utm_medium=picture)
 
 ## Project layout
 
